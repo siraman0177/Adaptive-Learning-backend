@@ -29,6 +29,7 @@ app.add_middleware(
     allow_origins=[
     "http://localhost:5173",
     "https://adaptive-learning-frontend.vercel.app",
+    "https://adaptive-learning-frontend-4jvncl16q.vercel.app"
 ],
     allow_credentials=True,
     allow_methods=["*"],
